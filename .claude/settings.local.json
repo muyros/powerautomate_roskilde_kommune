@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs cat:*)",
+      "Bash(gh repo view:*)",
+      "Bash(gh api:*)",
+      "Bash(python -c \"import sys,base64;print\\(base64.b64decode\\(sys.stdin.read\\(\\)\\).decode\\(\\)\\)\")",
+      "Bash(set PYTHONIOENCODING=utf-8:*)",
+      "Bash(python -c \"import sys,base64;sys.stdout.buffer.write\\(base64.b64decode\\(sys.stdin.read\\(\\)\\).encode\\(''utf-8'', errors=''replace''\\)\\)\")",
+      "Bash(python -c \"import sys,base64;sys.stdout.buffer.write\\(base64.b64decode\\(sys.stdin.read\\(\\)\\)\\)\")",
+      "Bash(python -m pip install:*)",
+      "Bash(npm install:*)",
+      "Bash(python:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite build)",
+      "Bash(uvicorn:*)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
